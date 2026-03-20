@@ -1,0 +1,52 @@
+.wrapper { display: flex; flex-direction: column; gap: 5px; }
+
+.label { font-size: 12.5px; font-weight: 500; color: var(--text-secondary); }
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+
+.hasError { border-color: var(--red) !important; }
+.hasError:focus-within { box-shadow: 0 0 0 3px var(--red-subtle) !important; }
+
+.input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 13.5px;
+  padding: 9px 12px;
+}
+
+.input::placeholder { color: var(--text-muted); }
+
+.sm .input { padding: 6px 10px; font-size: 12.5px; }
+.lg .input { padding: 12px 14px; font-size: 14px; }
+
+.prefix, .suffix {
+  padding: 0 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+  white-space: nowrap;
+  user-select: none;
+  display: flex;
+  align-items: center;
+}
+
+.hasPrefix { padding-left: 0; }
+.hasSuffix { padding-right: 0; }
+
+.error { font-size: 11px; color: var(--red); }
+.hint { font-size: 11px; color: var(--text-muted); }

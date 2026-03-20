@@ -1,0 +1,19 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+  letter-spacing: 0.1px;
+}
+
+.sm { font-size: 10px; padding: 2px 7px; }
+.md { font-size: 11px; padding: 3px 9px; }
+
+.default { background: var(--bg-elevated); color: var(--text-secondary); }
+.success { background: var(--green-subtle); color: var(--green); }
+.danger { background: var(--red-subtle); color: var(--red); }
+.warning { background: var(--yellow-subtle); color: var(--yellow); }
+.info { background: var(--accent-subtle); color: var(--accent); }
+.purple { background: var(--purple-subtle); color: var(--purple); }

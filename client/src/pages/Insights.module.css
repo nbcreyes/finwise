@@ -1,0 +1,166 @@
+.grid { display: flex; flex-direction: column; gap: 16px; }
+
+.section { display: flex; flex-direction: column; gap: 8px; }
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.insightList { display: flex; flex-direction: column; gap: 6px; }
+
+.insightCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.insightMsg { font-size: 13px; color: var(--text-primary); line-height: 1.5; }
+.insightCat { font-size: 11px; color: var(--text-muted); margin-top: 2px; display: block; }
+
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.panelHeader { margin-bottom: 10px; }
+.panelTitle { font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.panelSub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+.pieWrapper { display: flex; flex-direction: column; gap: 10px; }
+
+.legend { display: flex; flex-direction: column; gap: 3px; }
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 2px 0;
+}
+
+.legendDot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.legendLabel { flex: 1; font-size: 12px; color: var(--text-secondary); }
+.legendValue { font-size: 12px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); }
+
+.trendList { display: flex; flex-direction: column; gap: 1px; }
+
+.trendRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 6px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition);
+}
+
+.trendRow:hover { background: var(--bg-elevated); }
+
+.trendCat { flex: 1; font-size: 12px; color: var(--text-primary); }
+.trendAmounts { display: flex; align-items: center; gap: 8px; }
+.trendCurr { font-size: 12px; color: var(--text-secondary); font-family: var(--font-display); }
+.trendChange { font-size: 11px; font-weight: 600; min-width: 38px; text-align: right; }
+
+.chartLegend { display: flex; gap: 14px; margin-bottom: 4px; }
+
+.chartLegendItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.chartLegendDot { width: 7px; height: 7px; border-radius: 2px; }
+
+.categoryTable { display: flex; flex-direction: column; gap: 10px; }
+
+.categoryRow { display: flex; align-items: flex-start; gap: 10px; }
+
+.categoryRank {
+  width: 18px;
+  height: 18px;
+  background: var(--bg-elevated);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.categoryInfo { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+
+.categoryNameRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.categoryName { font-size: 12px; font-weight: 500; color: var(--text-primary); }
+.categoryAmount { font-size: 12px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); white-space: nowrap; }
+
+.categoryBarWrap { display: flex; align-items: center; gap: 8px; }
+
+.categoryBar {
+  flex: 1;
+  height: 4px;
+  background: var(--bg-elevated);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.categoryBarFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.categoryCount { font-size: 10px; color: var(--text-muted); white-space: nowrap; }
+
+.tooltip {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.tooltipLabel { font-size: 10px; color: var(--text-muted); margin-bottom: 3px; }
+.tooltipValue { font-size: 13px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); }
+.tooltipSub { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+.tooltipName { font-size: 11px; color: var(--text-muted); }
+
+.tooltipRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+}
+
+.tooltipDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .twoCol { grid-template-columns: 1fr; }
+}

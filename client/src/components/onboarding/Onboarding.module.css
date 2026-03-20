@@ -1,0 +1,221 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-base);
+  background-image: radial-gradient(ellipse at 20% 20%, rgba(79,110,247,0.1) 0%, transparent 60%),
+                    radial-gradient(ellipse at 80% 80%, rgba(168,85,247,0.06) 0%, transparent 60%);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.modal {
+  width: 100%;
+  max-width: 520px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  box-shadow: var(--shadow-lg);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 36px;
+  gap: 0;
+}
+
+.progressStep { display: flex; align-items: center; }
+
+.progressDot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.progressActive {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-subtle);
+}
+
+.progressDone {
+  background: var(--green-subtle);
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.progressLine {
+  width: 48px;
+  height: 1px;
+  background: var(--border);
+  transition: background var(--transition);
+}
+
+.progressLineDone { background: var(--green); }
+
+.step { display: flex; flex-direction: column; gap: 16px; }
+
+.welcomeIcon {
+  width: 64px;
+  height: 64px;
+  background: var(--accent-subtle);
+  color: var(--accent);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.welcomeTitle {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+.welcomeDesc {
+  font-size: 14px;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.7;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin: 4px 0;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.featureCheck { color: var(--green); flex-shrink: 0; }
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.stepDesc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+.accountList { display: flex; flex-direction: column; gap: 12px; max-height: 320px; overflow-y: auto; }
+
+.accountForm {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accountFormHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accountFormNum { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.removeBtn {
+  font-size: 12px;
+  color: var(--red);
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: opacity var(--transition);
+}
+
+.removeBtn:hover { opacity: 0.7; }
+
+.formRow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.field { display: flex; flex-direction: column; gap: 8px; }
+.fieldLabel { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+
+.colorPalette { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.colorDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+  border: 2px solid transparent;
+}
+
+.colorDot:hover { transform: scale(1.15); }
+
+.colorDotActive {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px currentColor;
+  transform: scale(1.1);
+}
+
+.addAccountBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+  font-family: var(--font-body);
+  cursor: pointer;
+  padding: 8px 0;
+  transition: opacity var(--transition);
+}
+
+.addAccountBtn:hover { opacity: 0.7; }
+
+.stepActions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.doneIcon {
+  width: 64px;
+  height: 64px;
+  background: var(--green-subtle);
+  color: var(--green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.doneActions { margin-top: 8px; }

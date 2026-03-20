@@ -1,0 +1,198 @@
+.wrapper { display: flex; flex-direction: column; gap: 16px; }
+
+.section {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeader { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+
+.sectionTitle { font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 2px; }
+.sectionSub { font-size: 12px; color: var(--text-muted); }
+
+.empty {
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+}
+
+.accountList { display: flex; flex-direction: column; gap: 2px; }
+
+.accountRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition);
+}
+
+.accountRow:hover { background: var(--bg-elevated); }
+.accountRow:hover .rowActions { opacity: 1; }
+
+.accountDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+.accountInfo { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.accountName { font-size: 13px; font-weight: 500; color: var(--text-primary); }
+.accountMeta { font-size: 11px; color: var(--text-muted); text-transform: capitalize; }
+
+.accountBalances { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
+.accountBalance { font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.accountBalancePHP { font-size: 10px; color: var(--text-muted); }
+
+.rowActions {
+  display: flex;
+  gap: 3px;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.iconBtn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: var(--text-muted);
+  transition: background var(--transition), color var(--transition);
+}
+
+.iconBtn:hover { background: var(--bg-hover); color: var(--text-primary); }
+.iconBtn.danger:hover { background: var(--red-subtle); color: var(--red); }
+
+.prefsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.thresholdsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.prefCard {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prefLabel { font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.prefHint { font-size: 11px; color: var(--text-muted); line-height: 1.5; margin-top: -4px; }
+
+.select {
+  width: 100%;
+  padding: 9px 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 13.5px;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color var(--transition);
+}
+
+.select:focus { border-color: var(--accent); }
+
+.slider { width: 100%; accent-color: var(--accent); cursor: pointer; }
+
+.sliderLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.segmented {
+  display: flex;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 3px;
+  gap: 3px;
+}
+
+.segBtn {
+  flex: 1;
+  padding: 6px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: background var(--transition), color var(--transition);
+}
+
+.segBtn:hover { color: var(--text-primary); }
+.segActive { background: var(--accent); color: #fff; }
+
+.checkLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.checkbox { width: 15px; height: 15px; accent-color: var(--accent); }
+
+.saveRow { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+
+.savedMsg { font-size: 12px; color: var(--green); }
+
+.form { display: flex; flex-direction: column; gap: 14px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+.colorPicker {
+  width: 44px;
+  height: 34px;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  padding: 2px;
+}
+.actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 4px; }
+
+.ratesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 8px;
+}
+
+.rateCard {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rateCurrency {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rateValue {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.rateSub {
+  font-size: 10px;
+  color: var(--text-muted);
+}

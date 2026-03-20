@@ -1,0 +1,100 @@
+.wrapper { display: flex; flex-direction: column; gap: 6px; }
+
+.label { font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+
+.inputRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: visible;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.inputRow:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+
+.inputRow.hasError { border-color: var(--red); }
+
+.currencyBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 10px 10px 12px;
+  border-right: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  transition: background var(--transition);
+  flex-shrink: 0;
+  font-family: var(--font-body);
+}
+
+.currencyBtn:hover { background: var(--bg-hover); }
+.currencyBtn.open { background: var(--bg-hover); }
+
+.flag { font-size: 16px; line-height: 1; }
+.currCode { font-size: 13px; font-weight: 600; color: var(--text-primary); }
+
+.chevron { color: var(--text-muted); transition: transform var(--transition); }
+.chevronUp { transform: rotate(180deg); }
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  min-width: 0;
+}
+
+.input::placeholder { color: var(--text-muted); font-weight: 400; }
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 300;
+  overflow: hidden;
+  min-width: 140px;
+  animation: dropIn 120ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  cursor: pointer;
+  transition: background var(--transition);
+  font-family: var(--font-body);
+}
+
+.option:hover { background: var(--bg-hover); }
+.optionActive { background: var(--accent-subtle); }
+.optionActive .optionLabel { color: var(--accent); }
+
+.optionLabel { flex: 1; font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.check { color: var(--accent); }
+
+.conversion { font-size: 12px; color: var(--accent); font-weight: 500; }
+
+.error { font-size: 12px; color: var(--red); }
+.hint { font-size: 12px; color: var(--text-muted); }
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

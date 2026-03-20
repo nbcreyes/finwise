@@ -1,0 +1,11 @@
+.wrapper { width: 100%; }
+
+.tooltip {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+}
+
+.tooltipDate { font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+.tooltipValue { font-size: 14px; font-weight: 600; color: var(--text-primary); font-family: var(--font-display); }

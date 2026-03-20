@@ -1,0 +1,13 @@
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.sm { padding: 16px; }
+.md { padding: 24px; }
+.lg { padding: 32px; }
+
+.hoverable:hover { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent-subtle); }
+.clickable { cursor: pointer; }
